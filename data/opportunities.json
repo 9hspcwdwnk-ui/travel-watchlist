@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T21:49:37.205658+00:00",
+  "updated_at": "2026-11-28T15:03:21.281292+00:00",
   "opportunities": [
     {
       "destination": "Seats.aero routes test",
@@ -13,7 +13,7 @@
       "two_seats": "Unknown",
       "recommendation": "Monitor",
       "score": 100,
-      "notes": "[{\"ID\": \"2RosDrNn5po9D6xOaCsTZyIB3Pt\", \"OriginAirport\": \"LAX\", \"OriginRegion\": \"North America\", \"DestinationAirport\": \"CUN\", \"DestinationRegion\": \"North America\", \"Distance\": 2119, \"Source\": \"aeromexico\", \"Connecting\": false}, {\"ID\": \"3DqL0dRMJbRGwMbl1mr4lT5tuSK\", \"OriginAirport\": \"GST\", \"OriginRegion\": \"North America\", \"DestinationAirport\": \"JNU\", \"DestinationRegion\": \"North America\", \"Distance\": 40, \"Source\": \"alaska\", \"Connecting\": false}, {\"ID\": \"2aWceuZ9xO5Qt2kMACvi5au95qJ\", \"OriginAirport\""
+      "notes": "[{\"ID\": \"2tbmMbFOC4yLuLlVBxOGmlNaTUt\", \"OriginAirport\": \"BSB\", \"OriginRegion\": \"South America\", \"DestinationAirport\": \"SDU\", \"DestinationRegion\": \"South America\", \"Distance\": 577, \"Source\": \"smiles\", \"Connecting\": false}, {\"ID\": \"3DqL0dRMJbRGwMbl1mr4lT5tuSK\", \"OriginAirport\": \"GST\", \"OriginRegion\": \"North America\", \"DestinationAirport\": \"JNU\", \"DestinationRegion\": \"North America\", \"Distance\": 40, \"Source\": \"alaska\", \"Connecting\": false}, {\"ID\": \"2aWceuZ9xO5Qt2kMACvi5au95qJ\", \"OriginAirport\": \"ZN"
     }
   ]
 }
