@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T01:15:33.993662+00:00",
+  "updated_at": "2026-12-02T11:36:20.603615+00:00",
   "opportunities": [
     {
       "destination": "Seats.aero routes test",
@@ -13,7 +13,7 @@
       "two_seats": "Unknown",
       "recommendation": "Monitor",
       "score": 100,
-      "notes": "[{\"ID\": \"3MZ0R5nTrp0FxoaPUklu8zKWv0L\", \"OriginAirport\": \"NAT\", \"OriginRegion\": \"South America\", \"DestinationAirport\": \"BSB\", \"DestinationRegion\": \"South America\", \"Distance\": 1101, \"Source\": \"latam\", \"Connecting\": false}, {\"ID\": \"2jps3rLp425ey9WAPwqiTtqxA01\", \"OriginAirport\": \"MZT\", \"OriginRegion\": \"North America\", \"DestinationAirport\": \"SFO\", \"DestinationRegion\": \"North America\", \"Distance\": 1382, \"Source\": \"qantas\", \"Connecting\": false}, {\"ID\": \"2SOyST7es8tJtfYHDH6xeqWDkHp\", \"OriginAirport\": \""
+      "notes": "[{\"ID\": \"2jps3rLp425ey9WAPwqiTtqxA01\", \"OriginAirport\": \"MZT\", \"OriginRegion\": \"North America\", \"DestinationAirport\": \"SFO\", \"DestinationRegion\": \"North America\", \"Distance\": 1382, \"Source\": \"qantas\", \"Connecting\": false}, {\"ID\": \"2SOyST7es8tJtfYHDH6xeqWDkHp\", \"OriginAirport\": \"BNE\", \"OriginRegion\": \"Oceania\", \"DestinationAirport\": \"PPP\", \"DestinationRegion\": \"Oceania\", \"Distance\": 556, \"Source\": \"velocity\", \"Connecting\": false}, {\"ID\": \"2Y85RdwRKSwURzBYQdJ9LDtw5LN\", \"OriginAirport\": \"LHR\", \"Ori"
     }
   ]
 }
