@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T21:06:28.568553+00:00",
+  "updated_at": "2026-12-07T18:29:52.325424+00:00",
   "opportunities": [
     {
       "destination": "Seats.aero routes test",
@@ -13,7 +13,7 @@
       "two_seats": "Unknown",
       "recommendation": "Monitor",
       "score": 100,
-      "notes": "[{\"ID\": \"2jps3rLp425ey9WAPwqiTtqxA01\", \"OriginAirport\": \"MZT\", \"OriginRegion\": \"North America\", \"DestinationAirport\": \"SFO\", \"DestinationRegion\": \"North America\", \"Distance\": 1382, \"Source\": \"qantas\", \"Connecting\": false}, {\"ID\": \"2SOyST7es8tJtfYHDH6xeqWDkHp\", \"OriginAirport\": \"BNE\", \"OriginRegion\": \"Oceania\", \"DestinationAirport\": \"PPP\", \"DestinationRegion\": \"Oceania\", \"Distance\": 556, \"Source\": \"velocity\", \"Connecting\": false}, {\"ID\": \"2Y85RdwRKSwURzBYQdJ9LDtw5LN\", \"OriginAirport\": \"LHR\", \"Ori"
+      "notes": "[{\"ID\": \"3Lw1J9fa95BMC602mBWD4264wLu\", \"OriginAirport\": \"ZAG\", \"OriginRegion\": \"Europe\", \"DestinationAirport\": \"YYZ\", \"DestinationRegion\": \"North America\", \"Distance\": 4399, \"Source\": \"porter\", \"Connecting\": false}, {\"ID\": \"3LQKCZ02WpajYJg3Fs2oE1sMpw5\", \"OriginAirport\": \"HND\", \"OriginRegion\": \"Asia\", \"DestinationAirport\": \"CTS\", \"DestinationRegion\": \"Asia\", \"Distance\": 510, \"Source\": \"jal\", \"Connecting\": false}, {\"ID\": \"2kjJlyKTo6ZM6o6Gdbxo2iHLXUp\", \"OriginAirport\": \"CDG\", \"OriginRegion\": \"Europ"
     }
   ]
 }
