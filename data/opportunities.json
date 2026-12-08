@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T18:29:52.325424+00:00",
+  "updated_at": "2026-12-08T02:48:06.217959+00:00",
   "opportunities": [
     {
       "destination": "Seats.aero routes test",
@@ -13,7 +13,7 @@
       "two_seats": "Unknown",
       "recommendation": "Monitor",
       "score": 100,
-      "notes": "[{\"ID\": \"3Lw1J9fa95BMC602mBWD4264wLu\", \"OriginAirport\": \"ZAG\", \"OriginRegion\": \"Europe\", \"DestinationAirport\": \"YYZ\", \"DestinationRegion\": \"North America\", \"Distance\": 4399, \"Source\": \"porter\", \"Connecting\": false}, {\"ID\": \"3LQKCZ02WpajYJg3Fs2oE1sMpw5\", \"OriginAirport\": \"HND\", \"OriginRegion\": \"Asia\", \"DestinationAirport\": \"CTS\", \"DestinationRegion\": \"Asia\", \"Distance\": 510, \"Source\": \"jal\", \"Connecting\": false}, {\"ID\": \"2kjJlyKTo6ZM6o6Gdbxo2iHLXUp\", \"OriginAirport\": \"CDG\", \"OriginRegion\": \"Europ"
+      "notes": "[{\"ID\": \"3LQKCZ02WpajYJg3Fs2oE1sMpw5\", \"OriginAirport\": \"HND\", \"OriginRegion\": \"Asia\", \"DestinationAirport\": \"CTS\", \"DestinationRegion\": \"Asia\", \"Distance\": 510, \"Source\": \"jal\", \"Connecting\": false}, {\"ID\": \"2kjJlyKTo6ZM6o6Gdbxo2iHLXUp\", \"OriginAirport\": \"CDG\", \"OriginRegion\": \"Europe\", \"DestinationAirport\": \"ATH\", \"DestinationRegion\": \"Europe\", \"Distance\": 1311, \"Source\": \"smiles\", \"Connecting\": false}, {\"ID\": \"3MZ0R5nTrp0FxoaPUklu8zKWv0L\", \"OriginAirport\": \"NAT\", \"OriginRegion\": \"South Americ"
     }
   ]
 }
